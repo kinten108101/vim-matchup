@@ -43,3 +43,45 @@
 (try_expression
   "try" @open.try
   "with" @mid.try.1) @scope.try
+
+(function_expression
+  "function" @open.case
+  "|" @mid.case) @scope.case
+
+(compilation_unit
+	(value_definition
+		"let" @open.case
+		(let_binding
+			"=" @mid.case.1)
+		("and" @mid.case.2)?) @scope.case)
+
+(metaocaml_bracket_expression
+	".<" @open.bracket
+	">." @close.bracket) @scope.bracket
+
+(type_definition
+ 	"type" @open.tcase
+  (type_binding
+		"=" @mid.tcase.1
+		body:
+		(variant_declaration
+			"|" @mid.tcase.2))) @scope.tcase
+
+(type_definition
+ 	"type" @open.tcase
+  (type_binding
+		"+=" @mid.tcase.1
+		body: (variant_declaration
+			"|" @mid.tcase.2))) @scope.tcase
+
+(type_definition
+ 	"type" @open.tcase
+  (type_binding
+		"+=" @mid.tcase)) @scope.tcase
+
+(let_expression
+	(value_definition
+		"let" @open.letx
+		(let_binding
+			"=" @mid.letx.1)
+		("and" @mid.letx.2)?) "in" @close.letx) @scope.letx
