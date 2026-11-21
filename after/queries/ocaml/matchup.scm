@@ -38,7 +38,7 @@
 (match_expression
   "match" @open.case
   "with" @mid.case.1
-  "|" @mid.case.2) @scope.case
+  ("|" @mid.case.2)?) @scope.case
 
 (try_expression
   "try" @open.try
