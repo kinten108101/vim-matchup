@@ -6,7 +6,9 @@
     "else" @mid.if.2)?) @scope.if
 
 (function_definition
-  "def" @open.function) @scope.function
+  "def" @open.function
+	":" @mid.function.0
+	) @scope.function
 
 (return_statement
   "return" @mid.function.1)
@@ -42,3 +44,13 @@
 (string
   (string_start) @open.quote_all
   (string_end) @close.quote_all) @scope.quote_all
+
+(import_from_statement
+	"from" @open.fromimport
+	"import" @mid.fromimport.1
+	) @scope.fromimport
+
+(class_definition
+  "class" @open.class
+	":" @mid.class.0
+	) @scope.class
