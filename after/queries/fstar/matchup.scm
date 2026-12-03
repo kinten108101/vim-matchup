@@ -66,3 +66,7 @@
 		"=" @mid.letx.1
 		("and" @mid.letx.2)? "in" @close.letx) @scope.letx
 
+(let_open_expression
+	"let" @open.letx
+	"in" @close.letx) @scope.letx
+
