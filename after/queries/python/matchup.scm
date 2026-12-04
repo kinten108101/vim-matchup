@@ -60,6 +60,11 @@
 	":" @mid.while.0
 	) @scope.while
 
+(with_statement
+  "with" @open.with
+	":" @mid.with.0
+	) @scope.with
+
 (for_statement
   "for" @open.for
   "in" @mid.for.1
