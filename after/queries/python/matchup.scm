@@ -1,5 +1,6 @@
 (if_statement
   "if" @open.if
+	":" @mid.if.0
   alternative: (elif_clause
     "elif" @mid.if.1)?
   alternative: (else_clause
