@@ -54,3 +54,14 @@
   "class" @open.class
 	":" @mid.class.0
 	) @scope.class
+
+(while_statement
+  "while" @open.while
+	":" @mid.while.0
+	) @scope.while
+
+(for_statement
+  "for" @open.for
+  "in" @mid.for.1
+	":" @mid.for.2
+	) @scope.for
