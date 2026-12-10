@@ -57,6 +57,13 @@
 			"=" @mid.case.1)
 		("and" @mid.case.2)?) @scope.case)
 
+(compilation_unit
+	(value_definition
+		(let_operator) @open.case
+		(let_binding
+			"=" @mid.case.1)
+		("and" @mid.case.2)?) @scope.case)
+
 (structure
 	(value_definition
 		"let" @open.case
