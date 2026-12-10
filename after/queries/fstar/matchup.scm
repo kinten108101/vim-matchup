@@ -61,6 +61,15 @@
 		("and" @mid.case.2)?) @scope.case
 )
 
+(source_file
+	(class_declaration
+		"class" @open.case
+		(type_definition
+			"=" @mid.case.1
+		)
+		("and" @mid.case.2)?
+	) @scope.case
+)
 
 (source_file
 	(instance_declaration
