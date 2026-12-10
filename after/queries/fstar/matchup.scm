@@ -57,6 +57,7 @@
 (source_file
 	(let_declaration
 		"let" @open.case
+		(":" @mid.case.0)?
 		"=" @mid.case.1
 		("and" @mid.case.2)?) @scope.case
 )
@@ -74,12 +75,14 @@
 (source_file
 	(instance_declaration
 		"instance" @open.case
+		":" @mid.case.0
 		"=" @mid.case.1
 		("and" @mid.case.2)?) @scope.case
 )
 
 (let_expression
 		"let" @open.letx
+		(":" @mid.letx.0)?
 		"=" @mid.letx.1
 		("and" @mid.letx.2)? "in" @close.letx) @scope.letx
 
