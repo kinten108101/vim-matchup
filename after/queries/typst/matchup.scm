@@ -2,11 +2,6 @@
 ; 	"let" @open.let
 ; 	"=" @mid.let) @scope.let
 
-(content
-	(item "-" @open.case)
-	(item "-" @mid.case)
-)
-
 (emph
 	"_" @open.emph
 	(text)
@@ -16,6 +11,10 @@
 (raw_blck
 	"```" @open.raw_blck
 	"```" @close.raw_blck) @scope.raw_blck
+
+	(let
+		"let" @open.letx
+		"=" @mid.letx) @scope.letx
 
 (code
 	"#" @open.let
