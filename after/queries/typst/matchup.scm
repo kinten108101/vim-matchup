@@ -13,6 +13,10 @@
 	"_" @close.emph
 ) @scope.emph
 
+(raw_blck
+	"```" @open.raw_blck
+	"```" @close.raw_blck) @scope.raw_blck
+
 (code
 	"#" @open.let
 	(let
