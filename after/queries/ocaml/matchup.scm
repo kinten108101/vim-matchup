@@ -141,3 +141,8 @@
 	".~(" @open.esc
 	")" @close.esc
 	) @scope.esc
+
+(value_specification
+	"val" @open.valuespec
+	":" @mid.valuespec
+	) @scope.valuespec
