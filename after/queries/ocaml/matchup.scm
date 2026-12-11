@@ -21,6 +21,12 @@
       "struct" @open.class
       "end" @close.class))) @scope.class
 
+(module_type_definition
+    (signature
+      "sig" @open.sig
+      "end" @close.sig)
+) @scope.sig
+
 (module_definition
 	"module" @open.moduledef
   (module_binding
