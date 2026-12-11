@@ -3,7 +3,9 @@
 ; 	"=" @mid.let) @scope.let
 
 (content
-	(item "-" @mid.case)) @scope.case
+	(item "-" @open.case)
+	(item "-" @mid.case)
+) @scope.case
 
 (emph
 	"_" @open.emph
