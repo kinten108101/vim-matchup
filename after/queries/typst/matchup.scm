@@ -14,7 +14,9 @@
 
 	(let
 		"let" @open.letx
-		"=" @mid.letx) @scope.letx
+		"=" @mid.letx
+		(";" @close.letx)?
+	) @scope.letx
 
 (code
 	"#" @open.let
