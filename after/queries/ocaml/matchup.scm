@@ -146,3 +146,8 @@
 	"val" @open.valuespec
 	":" @mid.valuespec
 	) @scope.valuespec
+
+(fun_expression
+	"fun" @open.fun
+	"->" @mid.fun
+	) @scope.fun
