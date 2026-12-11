@@ -27,6 +27,12 @@
       "end" @close.sig)
 ) @scope.sig
 
+(module_type_definition
+	"module" @open.moduletypedef
+	"type" @open.moduletypedef
+	"=" @mid.moduletypedef
+) @scope.moduletypedef
+
 (module_definition
 	"module" @open.moduledef
   (module_binding
