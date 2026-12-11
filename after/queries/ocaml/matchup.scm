@@ -21,6 +21,13 @@
       "struct" @open.class
       "end" @close.class))) @scope.class
 
+(module_definition
+	"module" @open.moduledef
+  (module_binding
+		"=" @mid.moduledef.0
+	)
+) @scope.moduledef
+
 (for_expression
   "for" @open.loop
   ("to")? @mid.loop.1
