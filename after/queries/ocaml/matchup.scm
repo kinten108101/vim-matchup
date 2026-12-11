@@ -60,6 +60,7 @@
 (compilation_unit
 	(value_definition
 		"let" @open.case
+		("rec" @open.case)?
 		(let_binding
 			"=" @mid.case.1)
 		("and" @mid.case.2)?) @scope.case)
@@ -67,6 +68,7 @@
 (structure
 	(value_definition
 		"let" @open.case
+		("rec" @open.case)?
 		(let_binding
 			"=" @mid.case.1)
 		("and" @mid.case.2)?) @scope.case)
@@ -103,6 +105,7 @@
 (let_expression
 	(value_definition
 		"let" @open.letx
+		("rec" @open.letx)?
 		(let_binding
 			"=" @mid.letx.1)
 		("and" @mid.letx.2)?) "in" @close.letx) @scope.letx
