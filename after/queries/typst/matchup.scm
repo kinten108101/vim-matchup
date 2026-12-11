@@ -5,7 +5,7 @@
 (content
 	(item "-" @open.case)
 	(item "-" @mid.case)
-) @scope.case
+)
 
 (emph
 	"_" @open.emph
