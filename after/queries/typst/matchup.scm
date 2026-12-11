@@ -16,6 +16,10 @@
 	"`" @open.raw_span
 	"`" @close.raw_span) @scope.raw_span
 
+(math
+	"$" @open.math
+	"$" @close.math) @scope.math
+
 	(let
 		"let" @open.letx
 		"=" @mid.letx
