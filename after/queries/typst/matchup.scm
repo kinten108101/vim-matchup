@@ -20,6 +20,13 @@
 (code
 	"#" @open.let
 	(let
-		"let" @open.let
-		"=" @mid.let)
+		"let" @mid.let.0
+		"=" @mid.let.1)
+) @scope.let
+
+(code
+	"#" @open.let
+	(set
+		"set" @mid.let.0
+		)
 ) @scope.let
