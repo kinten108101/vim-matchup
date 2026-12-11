@@ -12,10 +12,13 @@
 	"```" @open.raw_blck
 	"```" @close.raw_blck) @scope.raw_blck
 
+(raw_span
+	"`" @open.raw_span
+	"`" @close.raw_span) @scope.raw_span
+
 	(let
 		"let" @open.letx
 		"=" @mid.letx
-		(";" @close.letx)?
 	) @scope.letx
 
 (code
