@@ -47,3 +47,8 @@
 		(as "as" @mid.let.1)?
 		)
 ) @scope.let
+
+(list_of_items
+	(item "-" @open.case)
+	(item "-" @mid.case)
+) @scope.case
