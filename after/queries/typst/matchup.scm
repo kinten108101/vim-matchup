@@ -52,3 +52,8 @@
 	(item "-" @open.case)
 	(item "-" @mid.case)
 ) @scope.case
+
+(label
+	"<" @open.label
+	">" @close.label
+	) @scope.label
