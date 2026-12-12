@@ -38,3 +38,12 @@
 		"set" @mid.let.0
 		)
 ) @scope.let
+
+(code
+	"#" @open.let
+	(import
+		"import" @mid.let.0
+		(":" @mid.let.1)?
+		(as "as" @mid.let.1)?
+		)
+) @scope.let
