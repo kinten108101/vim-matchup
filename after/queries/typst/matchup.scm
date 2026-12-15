@@ -21,8 +21,8 @@
 	"$" @close.math) @scope.math
 
 (import
-	"import" @mid.letx.0
-	(":" @mid.letx.1)?
+	"import" @open.letx
+	(":" @mid.letx.0)?
 	(as "as" @mid.letx.1)?
 	) @scope.letx
 
