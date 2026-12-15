@@ -20,10 +20,16 @@
 	"$" @open.math
 	"$" @close.math) @scope.math
 
-	(let
-		"let" @open.letx
-		"=" @mid.letx
+(import
+	"import" @mid.letx.0
+	(":" @mid.letx.1)?
+	(as "as" @mid.letx.1)?
 	) @scope.letx
+
+(let
+	"let" @open.letx
+	"=" @mid.letx
+) @scope.letx
 
 (code
 	"#" @open.let
