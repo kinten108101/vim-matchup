@@ -157,7 +157,7 @@
 	"end" @close.object) @scope.object
 
 (method_definition
-	("method" @open.meth)?
-	("method!" @open.meth)?
+	"method" @open.meth
+	("!" @open.meth)?
 	"=" @mid.meth
 	) @scope.meth
