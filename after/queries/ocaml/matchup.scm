@@ -156,6 +156,11 @@
 	"object" @open.object
 	"end" @close.object) @scope.object
 
+(class_definition
+	"class" @open.class
+	(class_binding
+		"=" @mid.class.2)) @scope.class
+
 (method_definition
 	"method" @open.meth
 	("!" @open.meth)?
