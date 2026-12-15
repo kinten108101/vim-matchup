@@ -151,3 +151,13 @@
 	"fun" @open.fun
 	"->" @mid.fun
 	) @scope.fun
+
+(object_expression
+	"object" @open.object
+	"end" @close.object) @scope.object
+
+(method_definition
+	("method" @open.meth)?
+	("method!" @open.meth)?
+	"=" @mid.meth
+	) @scope.meth
